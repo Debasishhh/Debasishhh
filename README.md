@@ -31,6 +31,22 @@
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,docker,linux,git,bash&perline=8" alt="Python, C++, TypeScript, JavaScript, Docker, Linux, Git, Bash"/>
 </p>
 
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=Debasishhh&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debasishhh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+### Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Debasishhh/Debasishhh/output/github-snake-dark.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Debasishhh/Debasishhh/output/github-snake.svg"/>
+  </picture>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
