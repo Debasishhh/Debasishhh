@@ -35,7 +35,7 @@
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=Debasishhh&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debasishhh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="165" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages"/>
 </p>
 
 ### Contributions
