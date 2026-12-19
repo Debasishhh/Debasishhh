@@ -9,6 +9,9 @@
 </p>
 
 <p align="center">
+  <a href="https://debasishpadhy.com">
+    <img src="https://img.shields.io/badge/Portfolio-debasishpadhy.com-24292f?style=for-the-badge" alt="Portfolio at debasishpadhy.com"/>
+  </a>
   <a href="https://www.linkedin.com/in/debasish-padhy-b99a2b268">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
